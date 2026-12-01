@@ -17,7 +17,7 @@ pipeline that takes each model in turn. It converts the queries to Snowflake, pu
 binds the connections and refreshes it, then tests it against production: structure first, then whether the numbers
 match. Every step writes the model's state into Snowflake tables. My part was the dashboard and its agent.
 
-The trouble was that the status of the migration lived in many places. The pipeline's tables said what had been
+The migration's status lived in several places. The pipeline's tables said what had been
 tested. Azure DevOps held the stories, who they were assigned to and how far along they were. Getting a full picture
 of any one model meant checking several of them and piecing it together.
 
@@ -25,8 +25,8 @@ I built one Streamlit app that brings it all into a single place. Each model sho
 Azure DevOps story and progress: where it stands, what's blocking it, and who acts next. It also has a chat agent for
 plain-English questions about the migration.
 
-Having it in one place made the work much easier to follow. The team lead uses it to monitor progress and to give
-leadership updates. The team uses it for triage. I've walked colleagues through it, and it was part of a review with Snowflake's
+Having it in one place made the work much easier to follow. The team lead uses it to monitor progress and give
+leadership updates, and the team uses it for triage. I've walked colleagues through it, and it was part of a review with Snowflake's
 professional services team.
 
 [Try a mock-up of the dashboard](/dashboards/migration-tracker/). The models, people and numbers in it are made up.
@@ -85,7 +85,6 @@ runs on the warehouse runtime.
 
 Because the app is built entirely in code, improving it is routine. Each change is made in the Python files, tested,
 and deployed by script, so the app kept getting better as people used it without anyone rebuilding anything by hand.
-The list of changes [further down](#what-changed-as-people-used-it) all shipped that way.
 
 The app is five Python files, deployed together: the page itself, data loading, display rules, the 17 reports, and the
 agent call. Data loading runs one query per view, using the app's own session inside Snowflake and single sign-on when
@@ -93,8 +92,8 @@ I run it locally.
 
 The deploy script compares the stage with my local files and uploads only what changed. A guard stops it doing anything
 except listing the stage and uploading those five files. Afterwards it refreshes the stage directory and checks the file
-sizes match. That last step came from a real problem. After one upload the app kept serving the old files, because the
-stage directory doesn't refresh itself after a connector upload.
+sizes match. I added that last step after one upload left the app serving the old files, because the stage
+directory doesn't refresh itself after a connector upload.
 
 ## How I tested it
 
