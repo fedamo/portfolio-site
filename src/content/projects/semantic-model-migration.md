@@ -2,6 +2,9 @@
 title: "Moving BI models to a new warehouse without anyone noticing"
 summary: "I worked on moving production Power BI models from Synapse to Snowflake's gold layer, alongside a colleague's automated pipeline. Because the models lived as code in Git, a fix found in one could be rolled out to all of them."
 pubDate: 2026-11-21
+role: "BI developer: moved and checked the models; a colleague built the automated pipeline"
+scale: "Production Power BI semantic models, Synapse to Snowflake gold layer"
+outcome: "Most models at full or near-full parity with every remaining difference explained, several approved for deployment, and production data issues fixed upstream"
 status: live
 stack: [Power BI (PBIP/TMDL), Snowflake, Azure Synapse, Git, Azure DevOps, Python, REST APIs, Streamlit, Snowflake semantic views, Cortex agents, Claude Code]
 featured: true
@@ -9,12 +12,6 @@ sketch: layers
 skills: ["Data migration", "Metrics-as-code", "Fix once, apply at scale", "CI/CD", "Automated parity testing"]
 draft: false
 ---
-
-## Where it landed
-
-Most models reached full or near-full parity with production, every remaining difference was explained, and
-several were approved for deployment. The checks also found problems already in production, which were fixed
-upstream.
 
 ## The job
 

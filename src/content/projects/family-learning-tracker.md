@@ -2,6 +2,9 @@
 title: "Family Learning Tracker"
 summary: "A small private app that turns my kids' school curriculum into daily practice. They answer in the app, it works out why a wrong answer was wrong, and the next day's questions go after exactly that."
 pubDate: 2026-07-24
+role: "Solo build, from spec to deployment"
+scale: "One family, my kids' daily practice"
+outcome: "Answers marked with a likely misconception, which feeds the next day's questions"
 status: in-progress   # change to "live" if it's in daily use
 stack: [Next.js, TypeScript, PostgreSQL, Prisma, Claude API, Vercel]
 featured: true

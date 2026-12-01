@@ -2,6 +2,9 @@
 title: "A status dashboard with its own agent for a 100-model migration"
 summary: "Migration status was spread across several places. This Streamlit in Snowflake app brings it into one: pipeline results and Azure DevOps progress for every model, with a Cortex agent that answers questions from the same semantic view."
 pubDate: 2026-11-24
+role: "Designed and built the app, semantic view and agent"
+scale: "About 100 models, 17 reports, 244 automated tests"
+outcome: "One place for migration status, used for team triage and for progress updates to leadership"
 status: live
 stack: [Streamlit in Snowflake, Snowflake semantic views, Cortex Agents, Cortex Analyst, Python, SQL, Azure DevOps]
 featured: true

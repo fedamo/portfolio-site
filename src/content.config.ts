@@ -45,6 +45,9 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(), // one or two sentences for the card
+    role: z.string().optional(),    // case-study overview: my part
+    scale: z.string().optional(),   // case-study overview: size, users, team
+    outcome: z.string().optional(), // case-study overview: the result, facts only
     pubDate: z.coerce.date(),
     status: z.enum(['live', 'in-progress', 'archived']).default('in-progress'),
     stack: z.array(z.string()).default([]),

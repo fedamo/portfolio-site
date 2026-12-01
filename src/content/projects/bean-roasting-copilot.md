@@ -2,6 +2,9 @@
 title: "A bean roasting copilot"
 summary: "I'm still new to roasting coffee, and there's too much to watch at once. So I built a copilot that tracks the roast for me and tells me what to do next, based on the bean and the plan I set beforehand."
 pubDate: 2026-09-28
+role: "Solo build"
+scale: "One home roaster, three logged roasts, 57 tests"
+outcome: "Best roast so far: first crack at 9:15 with 3:08 of development (25%)"
 status: in-progress
 stack: [Python, Claude API, Bluetooth, WebSocket, Artisan]
 featured: true
