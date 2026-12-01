@@ -1,6 +1,6 @@
 ---
 title: "A bean roasting copilot"
-summary: "I'm still new to roasting coffee, and there's too much to watch at once. So I built a copilot that tracks the roast for me and tells me what to do next, based on the bean and the plan I set beforehand."
+summary: "I'm still new to roasting coffee, and there are many manual steps to watch at once. So I built a copilot that tracks the roast for me in real time and tells me what to do next on the fly."
 pubDate: 2026-09-28
 role: "Solo build"
 scale: "One home roaster, three logged roasts, 57 tests"
